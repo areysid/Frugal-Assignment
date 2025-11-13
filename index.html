@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registration Form - Intelligent Registration System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Registration Form</h1>
+    <form id="regForm" novalidate>
+      <div class="row">
+        <label>First Name *</label>
+        <input id="firstName" name="firstName" required />
+        <small class="error" id="err-firstName"></small>
+      </div>
+
+      <div class="row">
+        <label>Last Name *</label>
+        <input id="lastName" name="lastName" required />
+        <small class="error" id="err-lastName"></small>
+      </div>
+
+      <div class="row">
+        <label>Email *</label>
+        <input id="email" name="email" type="email" required />
+        <small class="error" id="err-email"></small>
+      </div>
+
+      <div class="row">
+        <label>Phone Number *</label>
+        <input id="phone" name="phone" required />
+        <small class="error" id="err-phone"></small>
+      </div>
+
+      <div class="row">
+        <label>Age</label>
+        <input id="age" name="age" type="number" min="0" />
+      </div>
+
+      <div class="row">
+        <label>Gender *</label>
+        <div class="gender">
+          <label><input type="radio" name="gender" value="male" required /> Male</label>
+          <label><input type="radio" name="gender" value="female" /> Female</label>
+          <label><input type="radio" name="gender" value="other" /> Other</label>
+        </div>
+        <small class="error" id="err-gender"></small>
+      </div>
+
+      <div class="row">
+        <label>Address</label>
+        <textarea id="address" name="address" rows="3"></textarea>
+      </div>
+
+      <div class="row">
+        <label>Country</label>
+        <select id="country"></select>
+      </div>
+
+      <div class="row">
+        <label>State</label>
+        <select id="state"></select>
+      </div>
+
+      <div class="row">
+        <label>City</label>
+        <select id="city"></select>
+      </div>
+
+      <div class="row">
+        <label>Password *</label>
+        <input id="password" name="password" type="password" required />
+        <meter id="pwd-meter" min="0" max="4" value="0"></meter>
+        <small id="pwd-text"></small>
+        <small class="error" id="err-password"></small>
+      </div>
+
+      <div class="row">
+        <label>Confirm Password *</label>
+        <input id="confirmPassword" name="confirmPassword" type="password" required />
+        <small class="error" id="err-confirmPassword"></small>
+      </div>
+
+      <div class="row">
+        <label><input id="terms" type="checkbox" /> I accept the Terms & Conditions *</label>
+        <small class="error" id="err-terms"></small>
+      </div>
+
+      <div class="row">
+        <button id="submitBtn" type="submit" disabled>Submit</button>
+      </div>
+
+      <div id="messages"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
